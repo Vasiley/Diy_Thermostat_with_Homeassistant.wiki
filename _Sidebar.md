@@ -1,5 +1,6 @@
 # ** Wiki **
-* [Home]
+* [Home](https://github.com/Vasiley/Diy_Thermostat_with_Homeassistant/wiki/Home)
+
 * [Built By]
 * [Built With]
 * [Acknowledgments]
